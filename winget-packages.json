@@ -15,6 +15,16 @@
 			"pin": true
 		},
 		{
+			"description": "Windows File Recovery",
+			"id": "9N26S50LN705",
+			"pin": true
+		},
+		{
+			"description": "DevToys-Preview",
+			"id": "9NBN8W1DS547",
+			"pin": true
+		},
+		{
 			"description": "Mp3tag",
 			"id": "9NN77TCQ1NC8",
 			"pin": true
@@ -28,8 +38,19 @@
 			"pin": true
 		},
 		{
-			"id": "Spicetify.Spicetify",
+			"description": "Canva.Affinity",
+			"id": "9NW9CX6H2JGL",
 			"pin": true
+		},
+		{
+			"description": "AgileBits.1Password",
+			"id": "9NZWS5X28P0J",
+			"pin": true
+		},
+		{
+			"id": "9P1HQ5TQZMGD",
+			"pin": true,
+			"description": "Microsoft Loop"
 		},
 		{
 			"description": "NeeView",
@@ -45,14 +66,46 @@
 			"pin": true
 		},
 		{
-			"description": "DevToys-Preview",
-			"id": "9NBN8W1DS547",
+			"id": "9PC3H3V7Q9CH",
+			"description": "Rufus.Rufus",
 			"pin": true
 		},
 		{
-			"id": "9P1HQ5TQZMGD",
+			"description": "Raycast",
+			"id": "9PFXXSHC64H3",
+			"pin": true
+		},
+		{
+			"description": "DevToys; Previewに切り替え",
+			"id": "9PGCV4V3BK4W",
+			"disabled": true
+		},
+		{
+			"description": "DevToys",
+			"id": "9PGCV4V3BK4W",
+			"pin": true
+		},
+		{
+			"description": "WinDbg",
+			"id": "9PGJGD53TN86",
+			"pin": true
+		},
+		{
+			"description": "Cinebench",
+			"id": "9PGZKJC81Q7J",
 			"pin": true,
-			"description": "Microsoft Loop"
+			"device": [
+				"Desktop"
+			]
+		},
+		{
+			"description": "Codex",
+			"id": "9PLM9XGG6VKS",
+			"pin": true
+		},
+		{
+			"id": "AgileBits.1Password.CLI",
+			"pin": true
 		},
 		{
 			"id": "Amazon.AWSCLI",
@@ -90,6 +143,13 @@
 			"id": "aria2.aria2"
 		},
 		{
+			"id": "Asus.DisplayWidgetCenter",
+			"pin": true,
+			"device": [
+				"Desktop"
+			]
+		},
+		{
 			"id": "Barry-ran.QtScrcpy"
 		},
 		{
@@ -115,6 +175,11 @@
 			"id": "calibre.calibre"
 		},
 		{
+			"id": "Canonical.Ubuntu",
+			"pin": true,
+			"skip_install": true
+		},
+		{
 			"id": "Canonical.Ubuntu.2404",
 			"pin": true,
 			"skip_install": true
@@ -123,12 +188,14 @@
 			"id": "chmln.sd"
 		},
 		{
-			"id": "cURL.cURL"
+			"id": "CodecGuide.K-LiteCodecPack.Basic",
+			"disabled": true,
+			"description": "一旦無効化してみる"
 		},
 		{
-			"id": "CodecGuide.K-LiteCodecPack.Basic"
-		},
-		{
+			"device": [
+				"Desktop"
+			],
 			"id": "CPUID.CPU-Z"
 		},
 		{
@@ -142,6 +209,11 @@
 		},
 		{
 			"id": "CrystalDewWorld.CrystalDiskMark"
+		},
+		{
+			"id": "cURL.cURL",
+			"disabled": true,
+			"description": "coreutilsにありそう"
 		},
 		{
 			"id": "dalance.procs"
@@ -169,6 +241,10 @@
 			"pin": true
 		},
 		{
+			"id": "ducaale.xh",
+			"description": "curl, httpieのrust版"
+		},
+		{
 			"id": "EaseUS.PartitionMaster",
 			"option": [
 				"--ignore-security-hash"
@@ -184,7 +260,8 @@
 		},
 		{
 			"id": "Evernote.Evernote",
-			"pin": true
+			"pin": true,
+			"disabled": true
 		},
 		{
 			"id": "eza-community.eza"
@@ -212,6 +289,10 @@
 		},
 		{
 			"id": "GitHub.cli"
+		},
+		{
+			"id": "GitHub.Copilot.Prerelease",
+			"pin": true
 		},
 		{
 			"id": "GOG.Galaxy",
@@ -260,10 +341,11 @@
 			"id": "HandBrake.HandBrake.CLI"
 		},
 		{
-			"id": "HTTPie.HTTPie"
+			"id": "HermannSchinagl.LinkShellExtension"
 		},
 		{
-			"id": "HermannSchinagl.LinkShellExtension"
+			"id": "HTTPie.HTTPie",
+			"disabled": true
 		},
 		{
 			"device": [
@@ -279,11 +361,23 @@
 			"disabled": true
 		},
 		{
+			"id": "JetBrains.dotPeek",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "JetBrains.dotTrace",
+			"pin": true,
+			"skip_install": true
+		},
+		{
 			"id": "JetBrains.Toolbox",
 			"pin": true
 		},
 		{
-			"id": "jftuga.less"
+			"id": "jftuga.less",
+			"disabled": true,
+			"description": "coreutilsにありそう"
 		},
 		{
 			"id": "JGraph.Draw",
@@ -298,6 +392,12 @@
 		{
 			"id": "Kitware.CMake",
 			"disabled": true
+		},
+		{
+			"id": "LAME.LAME"
+		},
+		{
+			"id": "libjxl.libjxl"
 		},
 		{
 			"device": [
@@ -327,6 +427,11 @@
 			"pin": true
 		},
 		{
+			"id": "mbuilov.sed",
+			"disabled": true,
+			"description": "coreutilsにありそう"
+		},
+		{
 			"id": "MediaArea.MediaInfo"
 		},
 		{
@@ -345,7 +450,20 @@
 			"skip_install": true
 		},
 		{
+			"id": "Microsoft.Coreutils"
+		},
+		{
 			"id": "Microsoft.DevHome",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.DirectX",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.DotNet.DesktopRuntime.10",
 			"pin": true,
 			"skip_install": true
 		},
@@ -366,6 +484,26 @@
 		},
 		{
 			"id": "Microsoft.DotNet.DesktopRuntime.8",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.DotNet.DesktopRuntime.9",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.DotNet.Native.Runtime",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.DotNet.Runtime.9",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.DotNet.SDK.10",
 			"pin": true,
 			"skip_install": true
 		},
@@ -395,6 +533,11 @@
 			"skip_install": true
 		},
 		{
+			"id": "Microsoft.GameInput",
+			"pin": true,
+			"skip_install": true
+		},
+		{
 			"id": "Microsoft.Office",
 			"pin": true,
 			"skip_install": true
@@ -403,10 +546,6 @@
 			"id": "Microsoft.OneDrive",
 			"pin": true,
 			"skip_install": true
-		},
-		{
-			"id": "Microsoft.PowerToys",
-			"pin": true
 		},
 		{
 			"id": "Microsoft.Teams",
@@ -430,6 +569,16 @@
 		},
 		{
 			"id": "Microsoft.UI.Xaml.2.8",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.VCLibs.14",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.VCLibs.Desktop.14",
 			"pin": true,
 			"skip_install": true
 		},
@@ -484,7 +633,7 @@
 			"skip_install": true
 		},
 		{
-			"id": "Microsoft.VisualStudio.2022.Community",
+			"id": "Microsoft.VisualStudio.Community",
 			"pin": true
 		},
 		{
@@ -494,6 +643,26 @@
 				"/silent /mergetasks=\"\"!desktopicon,addcontextmenufiles,addcontextmenufolders,associatewithfiles\"\""
 			],
 			"pin": true
+		},
+		{
+			"id": "Microsoft.WindowsAppRuntime.1.5",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.WindowsAppRuntime.1.6",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.WindowsAppRuntime.1.7",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.WindowsAppRuntime.1.8",
+			"pin": true,
+			"skip_install": true
 		},
 		{
 			"id": "Microsoft.WindowsTerminal.Preview",
@@ -511,7 +680,7 @@
 			"id": "MoritzBunkus.MKVToolNix"
 		},
 		{
-			"id": "Mozilla.Firefox.ja",
+			"id": "Mozilla.Firefox",
 			"pin": true
 		},
 		{
@@ -522,9 +691,6 @@
 			"pin": true
 		},
 		{
-			"id": "LAME.LAME"
-		},
-		{
 			"id": "MPC-BE.MPC-BE"
 		},
 		{
@@ -533,10 +699,17 @@
 		{
 			"id": "MusicBee.MusicBee",
 			"pin": true,
-			"disabled": true
+			"skip_install": true,
+			"description": "ベータ版が降ってこないので入れない"
 		},
 		{
 			"id": "namazso.OpenHashTab"
+		},
+		{
+			"id": "namazso.PawnIO",
+			"description": "Fan Controlの依存",
+			"pin": true,
+			"skip_install": true
 		},
 		{
 			"device": [
@@ -569,14 +742,17 @@
 			"id": "Ookla.Speedtest.CLI"
 		},
 		{
-			"id": "Ookla.Speedtest.Desktop"
+			"id": "Ookla.Speedtest.Desktop",
+			"disabled": true
 		},
 		{
-			"id": "Oracle.JDK.21",
+			"id": "OpenAI.Codex",
+			"description": "Codex CLI",
 			"pin": true
 		},
 		{
-			"id": "Piriform.Speccy"
+			"id": "Piriform.Speccy",
+			"disabled": true
 		},
 		{
 			"id": "Playnite.Playnite",
@@ -590,15 +766,36 @@
 			"pin": true
 		},
 		{
+			"id": "QNAP.QfinderPro",
+			"pin": true
+		},
+		{
 			"id": "Rainmeter.Rainmeter",
 			"disabled": true
 		},
 		{
-			"id": "Rufus.Rufus"
+			"id": "Rem0o.FanControl",
+			"pin": true,
+			"device": [
+				"Desktop"
+			]
 		},
 		{
 			"id": "Rustlang.Rustup",
 			"pin": true
+		},
+		{
+			"device": [
+				"Desktop"
+			],
+			"id": "SanDisk.Dashboard",
+			"pin": true
+		},
+		{
+			"id": "SDAssociation.SDMemoryCardFormatter",
+			"device": [
+				"Desktop"
+			]
 		},
 		{
 			"id": "sharkdp.bat"
@@ -609,6 +806,18 @@
 		{
 			"id": "SlackTechnologies.Slack",
 			"pin": true
+		},
+		{
+			"id": "SpecialK.SpecialK",
+			"pin": true,
+			"device": [
+				"Desktop"
+			]
+		},
+		{
+			"id": "Spicetify.Spicetify",
+			"pin": true,
+			"disabled": true
 		},
 		{
 			"id": "Spotify.Spotify",
@@ -622,7 +831,11 @@
 			"id": "Tailscale.Tailscale"
 		},
 		{
-			"id": "mbuilov.sed"
+			"id": "TechPowerUp.GPU-Z",
+			"pin": true,
+			"device": [
+				"Desktop"
+			]
 		},
 		{
 			"id": "TorProject.TorBrowser",
@@ -640,10 +853,13 @@
 				"Desktop"
 			],
 			"id": "Unity.UnityHub",
-			"pin": true
+			"pin": true,
+			"disabled": true
 		},
 		{
-			"id": "uutils.coreutils"
+			"id": "uutils.coreutils",
+			"disabled": true,
+			"description": "Microsoft.coreutils に切り替え"
 		},
 		{
 			"id": "Valve.Steam",
@@ -662,19 +878,25 @@
 			"id": "Wagnardsoft.DisplayDriverUninstaller"
 		},
 		{
-			"device": [
-				"Desktop"
-			],
-			"id": "SanDisk.Dashboard",
-			"pin": true
+			"id": "WinMerge.WinMerge"
 		},
 		{
-			"id": "WinMerge.WinMerge"
+			"id": "XP89DCGQ3K6VLD",
+			"description": "PowerToys",
+			"pin": true
 		},
 		{
 			"id": "XP8K0J757HHRDW",
 			"pin": true,
 			"description": "Audacity"
+		},
+		{
+			"description": "Dell Display and Peripheral Manager",
+			"id": "XPDNLRSZS027N2",
+			"pin": true,
+			"device": [
+				"Desktop"
+			]
 		},
 		{
 			"id": "XPFFTQ032PTPHF",
@@ -683,7 +905,8 @@
 		},
 		{
 			"id": "Zoom.Zoom",
-			"pin": true
+			"pin": true,
+			"disabled": true
 		}
 	]
 }
