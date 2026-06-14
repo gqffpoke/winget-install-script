@@ -1,5 +1,5 @@
 Param (
-    [string]$Manifest = "$PSScriptRoot/packages.json"
+    [string]$Manifest = "$PSScriptRoot/winget-packages.json"
 )
 
 function Main {
