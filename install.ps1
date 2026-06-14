@@ -13,7 +13,7 @@ function Install-Package {
         $Package
     )
     begin {
-        $index = 0
+        $index = 1
     }
     process {
         Write-Host "($index) Processing $($Package.id)..."
@@ -21,35 +21,42 @@ function Install-Package {
         if ($Package.disabled) {
             Write-Host "'disabled' が設定されているので、スキップします"
             Write-Host
+            # winget pin remove + winget uninstallしてもいいかも？
             return
         }
 
         if ($Package.skip_install) {
             Write-Host "'skip_install' が設定されているので、インストールをスキップします"
         }
+        elseif ($Package.device -and $env:COMPUTERNAME -notin $Package.device) {
+            Write-Host "インストール対象外のデバイスなので、インストールをスキップします"
+        }
         else {
-            if ($Package.device -and $env:COMPUTERNAME -notin $Package.device) {
-                Write-Host "'device' で指定されているデバイスなので、インストールをスキップします"
+            $installArgs = @(
+                "--exact"
+                "--id"
+                $Package.id
+                "--accept-package-agreements"
+                "--accept-source-agreements"
+            )
+            if ($Package.pin) {
+                $installArgs += "--no-upgrade"
             }
-            else {
-                # Use Invoke-Expression to handle $Package.option
-                $command = "winget install -e --id $($Package.id) $($Package.option -join " ") --accept-package-agreements --accept-source-agreements"
-                if ($Package.pin) {
-                    $command += " --no-upgrade"
-                }
-                Write-Host "Executing '$command'..."
+            if ($Package.option) {
+                $installArgs += $Package.option
+            }
 
-                Invoke-Expression $command
-            }
+            Write-Host "Executing 'winget install $installArgs'..."
+            winget install @installArgs
         }
 
         if ($Package.pin) {
             Write-Host "ピンを設定しています…"
-            winget pin add -e --id $Package.id --blocking
+            winget pin add --exact --id $Package.id --blocking
         }
         else {
             Write-Host "ピンを除去しています…"
-            winget pin remove -e --id $Package.id
+            winget pin remove --exact --id $Package.id
         }
 
         Write-Host
