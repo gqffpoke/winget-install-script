@@ -5,64 +5,64 @@
 			"id": "7zip.7zip"
 		},
 		{
-			"description": "AV1 Video Extension",
 			"id": "9MVZQVXJBQ9V",
+			"description": "AV1 Video Extension",
 			"pin": true
 		},
 		{
-			"description": "Windows App",
 			"id": "9N1F85V9T8BN",
+			"description": "Windows App",
 			"pin": true
 		},
 		{
-			"description": "Windows File Recovery",
 			"id": "9N26S50LN705",
+			"description": "Windows File Recovery",
 			"pin": true
 		},
 		{
-			"description": "DevToys-Preview",
 			"id": "9NBN8W1DS547",
+			"description": "DevToys-Preview",
 			"pin": true
 		},
 		{
-			"description": "Mp3tag",
 			"id": "9NN77TCQ1NC8",
+			"description": "Mp3tag",
 			"pin": true
 		},
 		{
+			"id": "9NVMNJCR03XV",
 			"description": "MSI Center",
+			"pin": true,
 			"device": [
 				"Desktop"
-			],
-			"id": "9NVMNJCR03XV",
-			"pin": true
+			]
 		},
 		{
-			"description": "Canva.Affinity",
 			"id": "9NW9CX6H2JGL",
+			"description": "Canva.Affinity",
 			"pin": true
 		},
 		{
-			"description": "AgileBits.1Password",
 			"id": "9NZWS5X28P0J",
+			"description": "AgileBits.1Password",
 			"pin": true
 		},
 		{
 			"id": "9P1HQ5TQZMGD",
-			"pin": true,
-			"description": "Microsoft Loop"
-		},
-		{
-			"description": "NeeView",
-			"device": [
-				"Desktop"
-			],
-			"id": "9P24Z53HC1JR",
+			"description": "Microsoft Loop",
 			"pin": true
 		},
 		{
-			"description": "Sysinternals",
+			"id": "9P24Z53HC1JR",
+			"description": "NeeView",
+			"pin": true,
+			"device": [
+				"Desktop"
+			]
+		},
+		{
 			"id": "9P7KNL5RWT25",
+			"description": "Sysinternals",
 			"pin": true
 		},
 		{
@@ -71,36 +71,36 @@
 			"pin": true
 		},
 		{
-			"description": "Raycast",
 			"id": "9PFXXSHC64H3",
+			"description": "Raycast",
 			"pin": true
 		},
 		{
-			"description": "DevToys; Previewに切り替え",
 			"id": "9PGCV4V3BK4W",
+			"description": "DevToys; Previewに切り替え",
 			"disabled": true
 		},
 		{
-			"description": "DevToys",
 			"id": "9PGCV4V3BK4W",
+			"description": "DevToys",
 			"pin": true
 		},
 		{
-			"description": "WinDbg",
 			"id": "9PGJGD53TN86",
+			"description": "WinDbg",
 			"pin": true
 		},
 		{
-			"description": "Cinebench",
 			"id": "9PGZKJC81Q7J",
+			"description": "Cinebench",
 			"pin": true,
 			"device": [
 				"Desktop"
 			]
 		},
 		{
-			"description": "Codex",
 			"id": "9PLM9XGG6VKS",
+			"description": "Codex",
 			"pin": true
 		},
 		{
@@ -113,23 +113,23 @@
 		},
 		{
 			"id": "Amazon.Games",
-			"pin": true,
-			"description": "Twitch"
+			"description": "Twitch",
+			"pin": true
 		},
 		{
 			"id": "Amazon.Kindle",
-			"device": [
-				"Desktop"
-			],
+			"description": "別途インストールする",
 			"pin": true,
 			"skip_install": true,
-			"description": "別途インストールする"
-		},
-		{
 			"device": [
 				"Desktop"
-			],
-			"id": "AndreWiethoff.ExactAudioCopy"
+			]
+		},
+		{
+			"id": "AndreWiethoff.ExactAudioCopy",
+			"device": [
+				"Desktop"
+			]
 		},
 		{
 			"id": "Anki.Anki",
@@ -153,10 +153,10 @@
 			"id": "Barry-ran.QtScrcpy"
 		},
 		{
-			"description": "Store版はブラウザ統合非対応",
 			"id": "Bitwarden.Bitwarden",
-			"pin": true,
-			"disabled": true
+			"description": "Store版はブラウザ統合非対応",
+			"disabled": true,
+			"pin": true
 		},
 		{
 			"id": "Bitwarden.CLI",
@@ -169,10 +169,10 @@
 			"id": "BurntSushi.ripgrep.MSVC"
 		},
 		{
+			"id": "calibre.calibre",
 			"device": [
 				"Desktop"
-			],
-			"id": "calibre.calibre"
+			]
 		},
 		{
 			"id": "Canonical.Ubuntu",
@@ -189,20 +189,20 @@
 		},
 		{
 			"id": "CodecGuide.K-LiteCodecPack.Basic",
-			"disabled": true,
-			"description": "一旦無効化してみる"
+			"description": "一旦無効化してみる",
+			"disabled": true
 		},
 		{
+			"id": "CPUID.CPU-Z",
 			"device": [
 				"Desktop"
-			],
-			"id": "CPUID.CPU-Z"
+			]
 		},
 		{
+			"id": "CPUID.HWMonitor",
 			"device": [
 				"Desktop"
-			],
-			"id": "CPUID.HWMonitor"
+			]
 		},
 		{
 			"id": "CrystalDewWorld.CrystalDiskInfo"
@@ -212,18 +212,18 @@
 		},
 		{
 			"id": "cURL.cURL",
-			"disabled": true,
-			"description": "coreutilsにありそう"
+			"description": "coreutilsにありそう",
+			"disabled": true
 		},
 		{
 			"id": "dalance.procs"
 		},
 		{
+			"id": "Daum.PotPlayer",
+			"pin": true,
 			"device": [
 				"Desktop"
-			],
-			"id": "Daum.PotPlayer",
-			"pin": true
+			]
 		},
 		{
 			"id": "DeepL.DeepL",
@@ -234,11 +234,11 @@
 			"pin": true
 		},
 		{
+			"id": "Docker.DockerDesktop",
+			"pin": true,
 			"device": [
 				"Desktop"
-			],
-			"id": "Docker.DockerDesktop",
-			"pin": true
+			]
 		},
 		{
 			"id": "ducaale.xh",
@@ -260,8 +260,8 @@
 		},
 		{
 			"id": "Evernote.Evernote",
-			"pin": true,
-			"disabled": true
+			"disabled": true,
+			"pin": true
 		},
 		{
 			"id": "eza-community.eza"
@@ -314,19 +314,19 @@
 			"id": "Google.PlatformTools"
 		},
 		{
+			"id": "GuinpinSoft.MakeMKV",
+			"description": "beta版をインストールする",
+			"pin": true,
+			"skip_install": true,
 			"device": [
 				"Desktop"
-			],
-			"id": "GuinpinSoft.MakeMKV",
-			"skip_install": true,
-			"pin": true,
-			"description": "beta版をインストールする"
+			]
 		},
 		{
+			"id": "Guru3D.Afterburner.Beta",
 			"device": [
 				"Desktop"
-			],
-			"id": "Guru3D.Afterburner.Beta"
+			]
 		},
 		{
 			"id": "Guru3D.RTSS"
@@ -348,10 +348,10 @@
 			"disabled": true
 		},
 		{
+			"id": "IDRIX.VeraCrypt",
 			"device": [
 				"Desktop"
-			],
-			"id": "IDRIX.VeraCrypt"
+			]
 		},
 		{
 			"id": "ImageMagick.ImageMagick"
@@ -376,8 +376,8 @@
 		},
 		{
 			"id": "jftuga.less",
-			"disabled": true,
-			"description": "coreutilsにありそう"
+			"description": "coreutilsにありそう",
+			"disabled": true
 		},
 		{
 			"id": "JGraph.Draw",
@@ -400,36 +400,36 @@
 			"id": "libjxl.libjxl"
 		},
 		{
+			"id": "LIGHTNINGUK.ImgBurn",
 			"device": [
 				"Desktop"
-			],
-			"id": "LIGHTNINGUK.ImgBurn"
+			]
 		},
 		{
-			"device": [
-				"Desktop"
-			],
 			"id": "LINE.LINE",
+			"pin": true,
 			"option": [
 				"--ignore-security-hash"
 			],
-			"pin": true
+			"device": [
+				"Desktop"
+			]
 		},
 		{
 			"id": "LLVM.LLVM",
 			"disabled": true
 		},
 		{
+			"id": "Logitech.GHUB",
+			"pin": true,
 			"device": [
 				"Desktop"
-			],
-			"id": "Logitech.GHUB",
-			"pin": true
+			]
 		},
 		{
 			"id": "mbuilov.sed",
-			"disabled": true,
-			"description": "coreutilsにありそう"
+			"description": "coreutilsにありそう",
+			"disabled": true
 		},
 		{
 			"id": "MediaArea.MediaInfo"
@@ -638,11 +638,11 @@
 		},
 		{
 			"id": "Microsoft.VisualStudioCode",
+			"pin": true,
 			"option": [
 				"--override",
 				"/silent /mergetasks=\"\"!desktopicon,addcontextmenufiles,addcontextmenufolders,associatewithfiles\"\""
-			],
-			"pin": true
+			]
 		},
 		{
 			"id": "Microsoft.WindowsAppRuntime.1.5",
@@ -684,11 +684,11 @@
 			"pin": true
 		},
 		{
+			"id": "Mozilla.Thunderbird.ja",
+			"pin": true,
 			"device": [
 				"Desktop"
-			],
-			"id": "Mozilla.Thunderbird.ja",
-			"pin": true
+			]
 		},
 		{
 			"id": "MPC-BE.MPC-BE"
@@ -698,9 +698,9 @@
 		},
 		{
 			"id": "MusicBee.MusicBee",
+			"description": "ベータ版が降ってこないので入れない",
 			"pin": true,
-			"skip_install": true,
-			"description": "ベータ版が降ってこないので入れない"
+			"skip_install": true
 		},
 		{
 			"id": "namazso.OpenHashTab"
@@ -712,11 +712,11 @@
 			"skip_install": true
 		},
 		{
+			"id": "NexusMods.Vortex",
+			"pin": true,
 			"device": [
 				"Desktop"
-			],
-			"id": "NexusMods.Vortex",
-			"pin": true
+			]
 		},
 		{
 			"id": "NickeManarin.ScreenToGif",
@@ -756,10 +756,10 @@
 		},
 		{
 			"id": "Playnite.Playnite",
+			"pin": true,
 			"device": [
 				"Desktop"
-			],
-			"pin": true
+			]
 		},
 		{
 			"id": "Proton.ProtonVPN",
@@ -785,11 +785,11 @@
 			"pin": true
 		},
 		{
+			"id": "SanDisk.Dashboard",
+			"pin": true,
 			"device": [
 				"Desktop"
-			],
-			"id": "SanDisk.Dashboard",
-			"pin": true
+			]
 		},
 		{
 			"id": "SDAssociation.SDMemoryCardFormatter",
@@ -816,8 +816,8 @@
 		},
 		{
 			"id": "Spicetify.Spicetify",
-			"pin": true,
-			"disabled": true
+			"disabled": true,
+			"pin": true
 		},
 		{
 			"id": "Spotify.Spotify",
@@ -849,17 +849,17 @@
 			"id": "UderzoSoftware.SpaceSniffer"
 		},
 		{
+			"id": "Unity.UnityHub",
+			"disabled": true,
+			"pin": true,
 			"device": [
 				"Desktop"
-			],
-			"id": "Unity.UnityHub",
-			"pin": true,
-			"disabled": true
+			]
 		},
 		{
 			"id": "uutils.coreutils",
-			"disabled": true,
-			"description": "Microsoft.coreutils に切り替え"
+			"description": "Microsoft.coreutils に切り替え",
+			"disabled": true
 		},
 		{
 			"id": "Valve.Steam",
@@ -887,12 +887,12 @@
 		},
 		{
 			"id": "XP8K0J757HHRDW",
-			"pin": true,
-			"description": "Audacity"
+			"description": "Audacity",
+			"pin": true
 		},
 		{
-			"description": "Dell Display and Peripheral Manager",
 			"id": "XPDNLRSZS027N2",
+			"description": "Dell Display and Peripheral Manager",
 			"pin": true,
 			"device": [
 				"Desktop"
@@ -900,13 +900,13 @@
 		},
 		{
 			"id": "XPFFTQ032PTPHF",
-			"pin": true,
-			"description": "UniGetUI (WingetUI)"
+			"description": "UniGetUI (WingetUI)",
+			"pin": true
 		},
 		{
 			"id": "Zoom.Zoom",
-			"pin": true,
-			"disabled": true
+			"disabled": true,
+			"pin": true
 		}
 	]
 }
