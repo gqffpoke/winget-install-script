@@ -20,6 +20,11 @@
 			"pin": true
 		},
 		{
+			"id": "9N3SQK8PDS8G",
+			"description": "NickeManarin.ScreenToGif",
+			"pin": true
+		},
+		{
 			"id": "9NBN8W1DS547",
 			"description": "DevToys-Preview",
 			"pin": true
@@ -27,6 +32,11 @@
 		{
 			"id": "9NN77TCQ1NC8",
 			"description": "Mp3tag",
+			"pin": true
+		},
+		{
+			"id": "9NT1R1C2HH7J",
+			"description": "ChatGPT",
 			"pin": true
 		},
 		{
@@ -50,6 +60,7 @@
 		{
 			"id": "9P1HQ5TQZMGD",
 			"description": "Microsoft Loop",
+			"disabled": true,
 			"pin": true
 		},
 		{
@@ -79,11 +90,6 @@
 			"id": "9PGCV4V3BK4W",
 			"description": "DevToys; Previewに切り替え",
 			"disabled": true
-		},
-		{
-			"id": "9PGCV4V3BK4W",
-			"description": "DevToys",
-			"pin": true
 		},
 		{
 			"id": "9PGJGD53TN86",
@@ -219,6 +225,9 @@
 			"id": "dalance.procs"
 		},
 		{
+			"id": "dandavison.delta"
+		},
+		{
 			"id": "Daum.PotPlayer",
 			"pin": true,
 			"device": [
@@ -295,6 +304,9 @@
 			"pin": true
 		},
 		{
+			"id": "GitHub.GitLFS"
+		},
+		{
 			"id": "GOG.Galaxy",
 			"pin": true
 		},
@@ -359,6 +371,10 @@
 		{
 			"id": "Inkscape.Inkscape",
 			"disabled": true
+		},
+		{
+			"id": "jdx.mise",
+			"pin": true
 		},
 		{
 			"id": "JetBrains.dotPeek",
@@ -684,6 +700,9 @@
 			"pin": true
 		},
 		{
+			"id": "Mozilla.opus-tools"
+		},
+		{
 			"id": "Mozilla.Thunderbird.ja",
 			"pin": true,
 			"device": [
@@ -719,14 +738,15 @@
 			]
 		},
 		{
-			"id": "NickeManarin.ScreenToGif",
-			"pin": true
-		},
-		{
 			"id": "Notepad++.Notepad++"
 		},
 		{
 			"id": "Notion.Notion",
+			"pin": true
+		},
+		{
+			"id": "OBSProject.OBSStudio",
+			"disabled": true,
 			"pin": true
 		},
 		{
@@ -760,6 +780,10 @@
 			"device": [
 				"Desktop"
 			]
+		},
+		{
+			"id": "Proton.ProtonPass",
+			"pin": true
 		},
 		{
 			"id": "Proton.ProtonVPN",
@@ -869,16 +893,22 @@
 			"id": "VideoLAN.x264"
 		},
 		{
-			"id": "voidtools.Everything"
+			"id": "voidtools.Everything.Alpha"
 		},
 		{
-			"id": "voidtools.Everything.Alpha"
+			"id": "voidtools.Everything.Beta"
 		},
 		{
 			"id": "Wagnardsoft.DisplayDriverUninstaller"
 		},
 		{
 			"id": "WinMerge.WinMerge"
+		},
+		{
+			"id": "WinSCP.WinSCP"
+		},
+		{
+			"id": "Xiph.FLAC"
 		},
 		{
 			"id": "XP89DCGQ3K6VLD",
