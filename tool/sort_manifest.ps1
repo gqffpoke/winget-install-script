@@ -19,6 +19,7 @@ function Sort-PackageProperty {
 
     $propertyOrder = @(
         "id"
+        "source"
         "description"
         "disabled"
         "pin"

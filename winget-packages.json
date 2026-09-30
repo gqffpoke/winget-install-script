@@ -2,45 +2,90 @@
 	"$schema": "./packages.schema.json",
 	"packages": [
 		{
-			"id": "7zip.7zip"
+			"id": "7zip.7zip",
+			"source": "winget"
+		},
+		{
+			"id": "9MVVSZK43QQW",
+			"source": "msstore",
+			"description": "JGraph.Draw",
+			"disabled": true,
+			"pin": true
 		},
 		{
 			"id": "9MVZQVXJBQ9V",
+			"source": "msstore",
 			"description": "AV1 Video Extension",
 			"pin": true
 		},
 		{
 			"id": "9N1F85V9T8BN",
+			"source": "msstore",
 			"description": "Windows App",
 			"pin": true
 		},
 		{
 			"id": "9N26S50LN705",
+			"source": "msstore",
 			"description": "Windows File Recovery",
 			"pin": true
 		},
 		{
 			"id": "9N3SQK8PDS8G",
+			"source": "msstore",
 			"description": "NickeManarin.ScreenToGif",
 			"pin": true
 		},
 		{
+			"id": "9N8G5RFZ9XK3",
+			"source": "msstore",
+			"description": "Microsoft.WindowsTerminal.Preview",
+			"disabled": true,
+			"pin": true
+		},
+		{
+			"id": "9N9KDPHV91JT",
+			"source": "msstore",
+			"description": "flux.flux",
+			"pin": true
+		},
+		{
+			"id": "9NBLGGH4Z6F2",
+			"source": "msstore",
+			"description": "CrystalDewWorld.CrystalDiskMark"
+		},
+		{
 			"id": "9NBN8W1DS547",
+			"source": "msstore",
 			"description": "DevToys-Preview",
 			"pin": true
 		},
 		{
+			"id": "9NCBCSZSJRSB",
+			"source": "msstore",
+			"description": "Spotify.Spotify",
+			"pin": true
+		},
+		{
+			"id": "9NK81654HHV5",
+			"source": "msstore",
+			"description": "MediaArea.MediaInfo.GUI"
+		},
+		{
 			"id": "9NN77TCQ1NC8",
+			"source": "msstore",
 			"description": "Mp3tag",
 			"pin": true
 		},
 		{
 			"id": "9NT1R1C2HH7J",
-			"description": "ChatGPT",
+			"source": "msstore",
+			"description": "ChatGPT Classic",
 			"pin": true
 		},
 		{
 			"id": "9NVMNJCR03XV",
+			"source": "msstore",
 			"description": "MSI Center",
 			"pin": true,
 			"device": [
@@ -49,22 +94,26 @@
 		},
 		{
 			"id": "9NW9CX6H2JGL",
+			"source": "msstore",
 			"description": "Canva.Affinity",
 			"pin": true
 		},
 		{
 			"id": "9NZWS5X28P0J",
+			"source": "msstore",
 			"description": "AgileBits.1Password",
 			"pin": true
 		},
 		{
 			"id": "9P1HQ5TQZMGD",
+			"source": "msstore",
 			"description": "Microsoft Loop",
 			"disabled": true,
 			"pin": true
 		},
 		{
 			"id": "9P24Z53HC1JR",
+			"source": "msstore",
 			"description": "NeeView",
 			"pin": true,
 			"device": [
@@ -72,32 +121,51 @@
 			]
 		},
 		{
+			"id": "9P4CLT2RJ1RS",
+			"source": "msstore",
+			"description": "MusicBee.MusicBee; ベータ版が降ってこないので入れない",
+			"disabled": true,
+			"pin": true
+		},
+		{
 			"id": "9P7KNL5RWT25",
+			"source": "msstore",
 			"description": "Sysinternals",
 			"pin": true
 		},
 		{
 			"id": "9PC3H3V7Q9CH",
+			"source": "msstore",
 			"description": "Rufus.Rufus",
 			"pin": true
 		},
 		{
+			"id": "9PD9BHGLFC7H",
+			"source": "msstore",
+			"description": "Inkscape.Inkscape",
+			"disabled": true
+		},
+		{
 			"id": "9PFXXSHC64H3",
+			"source": "msstore",
 			"description": "Raycast",
 			"pin": true
 		},
 		{
 			"id": "9PGCV4V3BK4W",
+			"source": "msstore",
 			"description": "DevToys; Previewに切り替え",
 			"disabled": true
 		},
 		{
 			"id": "9PGJGD53TN86",
+			"source": "msstore",
 			"description": "WinDbg",
 			"pin": true
 		},
 		{
 			"id": "9PGZKJC81Q7J",
+			"source": "msstore",
 			"description": "Cinebench",
 			"pin": true,
 			"device": [
@@ -105,25 +173,49 @@
 			]
 		},
 		{
+			"id": "9PJSDV0VPK04",
+			"source": "msstore",
+			"description": "Bitwarden.Bitwarden; Store版はブラウザ統合非対応",
+			"disabled": true,
+			"pin": true
+		},
+		{
 			"id": "9PLM9XGG6VKS",
-			"description": "Codex",
+			"source": "msstore",
+			"description": "ChatGPT (Codex)",
+			"pin": true
+		},
+		{
+			"id": "9PNSJCLXDZ0V",
+			"source": "msstore",
+			"description": "GIMP.GIMP.3",
+			"disabled": true
+		},
+		{
+			"id": "9WZDNCRDK3WP",
+			"source": "msstore",
+			"description": "SlackTechnologies.Slack",
 			"pin": true
 		},
 		{
 			"id": "AgileBits.1Password.CLI",
+			"source": "winget",
 			"pin": true
 		},
 		{
 			"id": "Amazon.AWSCLI",
+			"source": "winget",
 			"disabled": true
 		},
 		{
 			"id": "Amazon.Games",
+			"source": "winget",
 			"description": "Twitch",
 			"pin": true
 		},
 		{
 			"id": "Amazon.Kindle",
+			"source": "winget",
 			"description": "別途インストールする",
 			"pin": true,
 			"skip_install": true,
@@ -133,200 +225,186 @@
 		},
 		{
 			"id": "AndreWiethoff.ExactAudioCopy",
+			"source": "winget",
 			"device": [
 				"Desktop"
 			]
 		},
 		{
 			"id": "Anki.Anki",
+			"source": "winget",
 			"disabled": true
 		},
 		{
 			"id": "antonreshetov.massCode",
+			"source": "winget",
 			"disabled": true
 		},
 		{
-			"id": "aria2.aria2"
+			"id": "aria2.aria2",
+			"source": "winget"
+		},
+		{
+			"id": "ast-grep.ast-grep",
+			"source": "winget"
 		},
 		{
 			"id": "Asus.DisplayWidgetCenter",
+			"source": "winget",
 			"pin": true,
 			"device": [
 				"Desktop"
 			]
 		},
 		{
-			"id": "Barry-ran.QtScrcpy"
-		},
-		{
-			"id": "Bitwarden.Bitwarden",
-			"description": "Store版はブラウザ統合非対応",
-			"disabled": true,
-			"pin": true
+			"id": "Barry-ran.QtScrcpy",
+			"source": "winget"
 		},
 		{
 			"id": "Bitwarden.CLI",
+			"source": "winget",
 			"disabled": true
 		},
 		{
-			"id": "bootandy.dust"
+			"id": "bootandy.dust",
+			"source": "winget"
 		},
 		{
-			"id": "BurntSushi.ripgrep.MSVC"
+			"id": "BurntSushi.ripgrep.MSVC",
+			"source": "winget"
 		},
 		{
 			"id": "calibre.calibre",
+			"source": "winget",
 			"device": [
 				"Desktop"
 			]
 		},
 		{
 			"id": "Canonical.Ubuntu",
+			"source": "winget",
 			"pin": true,
 			"skip_install": true
 		},
 		{
 			"id": "Canonical.Ubuntu.2404",
+			"source": "winget",
 			"pin": true,
 			"skip_install": true
 		},
 		{
-			"id": "chmln.sd"
+			"id": "chmln.sd",
+			"source": "winget"
 		},
 		{
 			"id": "CodecGuide.K-LiteCodecPack.Basic",
-			"description": "一旦無効化してみる",
+			"source": "winget",
 			"disabled": true
 		},
 		{
 			"id": "CPUID.CPU-Z",
+			"source": "winget",
 			"device": [
 				"Desktop"
 			]
 		},
 		{
 			"id": "CPUID.HWMonitor",
+			"source": "winget",
 			"device": [
 				"Desktop"
 			]
 		},
 		{
-			"id": "CrystalDewWorld.CrystalDiskInfo"
-		},
-		{
-			"id": "CrystalDewWorld.CrystalDiskMark"
-		},
-		{
 			"id": "cURL.cURL",
+			"source": "winget",
 			"description": "coreutilsにありそう",
 			"disabled": true
 		},
 		{
-			"id": "dalance.procs"
+			"id": "dalance.procs",
+			"source": "winget"
 		},
 		{
-			"id": "dandavison.delta"
-		},
-		{
-			"id": "Daum.PotPlayer",
-			"pin": true,
-			"device": [
-				"Desktop"
-			]
-		},
-		{
-			"id": "DeepL.DeepL",
-			"pin": true
-		},
-		{
-			"id": "Discord.Discord",
-			"pin": true
-		},
-		{
-			"id": "Docker.DockerDesktop",
-			"pin": true,
-			"device": [
-				"Desktop"
-			]
+			"id": "dandavison.delta",
+			"source": "winget"
 		},
 		{
 			"id": "ducaale.xh",
+			"source": "winget",
 			"description": "curl, httpieのrust版"
 		},
 		{
-			"id": "EaseUS.PartitionMaster",
-			"option": [
-				"--ignore-security-hash"
-			]
+			"id": "EaseUS.TodoBackup",
+			"source": "winget",
+			"pin": true,
+			"disabled": true
 		},
 		{
-			"id": "EaseUS.TodoBackup",
-			"pin": true
+			"id": "ElectronicArts.EADesktop",
+			"source": "winget"
 		},
 		{
 			"id": "EpicGames.EpicGamesLauncher",
+			"source": "winget",
 			"pin": true
 		},
 		{
-			"id": "Evernote.Evernote",
-			"disabled": true,
-			"pin": true
+			"id": "eza-community.eza",
+			"source": "winget"
 		},
 		{
-			"id": "eza-community.eza"
+			"id": "FastCopy.FastCopy",
+			"source": "winget"
 		},
 		{
-			"id": "FastCopy.FastCopy"
+			"id": "gerardog.gsudo",
+			"source": "winget"
 		},
 		{
-			"id": "flux.flux",
-			"pin": true
+			"id": "Git.Git",
+			"source": "winget"
 		},
 		{
-			"id": "Foxit.FoxitReader",
-			"pin": true
-		},
-		{
-			"id": "gerardog.gsudo"
-		},
-		{
-			"id": "GIMP.GIMP.3",
-			"disabled": false
-		},
-		{
-			"id": "Git.Git"
-		},
-		{
-			"id": "GitHub.cli"
+			"id": "GitHub.cli",
+			"source": "winget"
 		},
 		{
 			"id": "GitHub.Copilot.Prerelease",
+			"source": "winget",
 			"pin": true
 		},
 		{
-			"id": "GitHub.GitLFS"
+			"id": "GitHub.GitLFS",
+			"source": "winget"
 		},
 		{
 			"id": "GOG.Galaxy",
+			"source": "winget",
 			"pin": true
 		},
 		{
 			"id": "Google.Chrome",
+			"source": "winget",
 			"pin": true
 		},
 		{
 			"id": "Google.GoogleDrive",
+			"source": "winget",
 			"pin": true
 		},
 		{
 			"id": "Google.JapaneseIME",
+			"source": "winget",
 			"pin": true
 		},
 		{
-			"id": "Google.PlatformTools"
+			"id": "Google.PlatformTools",
+			"source": "winget"
 		},
 		{
 			"id": "GuinpinSoft.MakeMKV",
+			"source": "winget",
 			"description": "beta版をインストールする",
 			"pin": true,
 			"skip_install": true,
@@ -336,93 +414,746 @@
 		},
 		{
 			"id": "Guru3D.Afterburner.Beta",
+			"source": "winget",
 			"device": [
 				"Desktop"
 			]
 		},
 		{
-			"id": "Guru3D.RTSS"
+			"id": "Guru3D.RTSS",
+			"source": "winget"
 		},
 		{
-			"id": "Gyan.FFmpeg.Shared"
+			"id": "Gyan.FFmpeg.Shared",
+			"source": "winget"
 		},
 		{
-			"id": "HandBrake.HandBrake"
+			"id": "HandBrake.HandBrake",
+			"source": "winget"
 		},
 		{
-			"id": "HandBrake.HandBrake.CLI"
+			"id": "HandBrake.HandBrake.CLI",
+			"source": "winget"
 		},
 		{
-			"id": "HermannSchinagl.LinkShellExtension"
+			"id": "HermannSchinagl.LinkShellExtension",
+			"source": "winget"
 		},
 		{
 			"id": "HTTPie.HTTPie",
+			"source": "winget",
 			"disabled": true
 		},
 		{
 			"id": "IDRIX.VeraCrypt",
+			"source": "winget",
 			"device": [
 				"Desktop"
 			]
 		},
 		{
-			"id": "ImageMagick.ImageMagick"
-		},
-		{
-			"id": "Inkscape.Inkscape",
-			"disabled": true
+			"id": "ImageMagick.ImageMagick",
+			"source": "winget"
 		},
 		{
 			"id": "jdx.mise",
+			"source": "winget",
 			"pin": true
 		},
 		{
 			"id": "JetBrains.dotPeek",
+			"source": "winget",
 			"pin": true,
 			"skip_install": true
 		},
 		{
 			"id": "JetBrains.dotTrace",
+			"source": "winget",
 			"pin": true,
 			"skip_install": true
 		},
 		{
-			"id": "JetBrains.Toolbox",
-			"pin": true
-		},
-		{
 			"id": "jftuga.less",
+			"source": "winget",
 			"description": "coreutilsにありそう",
 			"disabled": true
 		},
 		{
-			"id": "JGraph.Draw",
-			"pin": true
+			"id": "jqlang.jq",
+			"source": "winget"
 		},
 		{
-			"id": "jqlang.jq"
-		},
-		{
-			"id": "junegunn.fzf"
+			"id": "junegunn.fzf",
+			"source": "winget"
 		},
 		{
 			"id": "Kitware.CMake",
+			"source": "winget",
 			"disabled": true
 		},
 		{
-			"id": "LAME.LAME"
+			"id": "LAME.LAME",
+			"source": "winget"
 		},
 		{
-			"id": "libjxl.libjxl"
+			"id": "libjxl.libjxl",
+			"source": "winget"
 		},
 		{
 			"id": "LIGHTNINGUK.ImgBurn",
+			"source": "winget",
 			"device": [
 				"Desktop"
 			]
 		},
 		{
-			"id": "LINE.LINE",
+			"id": "LLVM.LLVM",
+			"source": "winget",
+			"disabled": true
+		},
+		{
+			"id": "Logitech.GHUB",
+			"source": "winget",
+			"pin": true,
+			"device": [
+				"Desktop"
+			]
+		},
+		{
+			"id": "mbuilov.sed",
+			"source": "winget",
+			"description": "coreutilsにありそう",
+			"disabled": true
+		},
+		{
+			"id": "MediaArea.MediaInfo",
+			"source": "winget"
+		},
+		{
+			"id": "Meta.Zstandard",
+			"source": "winget"
+		},
+		{
+			"id": "MHNexus.HxD",
+			"source": "winget"
+		},
+		{
+			"id": "Microsoft.365Copilot",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.AppInstaller",
+			"source": "winget",
+			"description": "winget cli",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.Coreutils",
+			"source": "winget"
+		},
+		{
+			"id": "Microsoft.DevHome",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.DirectX",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.DotNet.DesktopRuntime.10",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.DotNet.DesktopRuntime.5",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.DotNet.DesktopRuntime.6",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.DotNet.DesktopRuntime.7",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.DotNet.DesktopRuntime.8",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.DotNet.DesktopRuntime.9",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.DotNet.Native.Runtime",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.DotNet.Runtime.9",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.DotNet.SDK.10",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.DotNet.SDK.3_1",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.DotNet.SDK.6",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.DotNet.SDK.8",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.Edge",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.EdgeWebView2Runtime",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.GameInput",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.Office",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.OneDrive",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.Outlook",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.PowerShell",
+			"source": "winget"
+		},
+		{
+			"id": "Microsoft.Teams",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.Teams.Classic",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.Teams.Free",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.UI.Xaml.2.7",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.UI.Xaml.2.8",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.VCLibs.14",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.VCLibs.Desktop.14",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.VCRedist.2008.x64",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.VCRedist.2008.x86",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.VCRedist.2010.x64",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.VCRedist.2010.x86",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.VCRedist.2012.x64",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.VCRedist.2012.x86",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.VCRedist.2013.x64",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.VCRedist.2013.x86",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.VCRedist.2015+.x64",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.VCRedist.2015+.x86",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.VisualStudio.Community",
+			"source": "winget",
+			"pin": true
+		},
+		{
+			"id": "Microsoft.VisualStudioCode",
+			"source": "winget",
+			"pin": true,
+			"option": [
+				"--override",
+				"/silent /mergetasks=\"\"!desktopicon,addcontextmenufiles,addcontextmenufolders,associatewithfiles\"\""
+			]
+		},
+		{
+			"id": "Microsoft.WindowsAppRuntime.1.5",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.WindowsAppRuntime.1.6",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.WindowsAppRuntime.1.7",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.WindowsAppRuntime.1.8",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.WindowsAppRuntime.2",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "Microsoft.WSL",
+			"source": "winget",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "MikeFarah.yq",
+			"source": "winget"
+		},
+		{
+			"id": "MoritzBunkus.MKVToolNix",
+			"source": "winget"
+		},
+		{
+			"id": "Mozilla.Firefox",
+			"source": "winget",
+			"pin": true
+		},
+		{
+			"id": "Mozilla.opus-tools",
+			"source": "winget"
+		},
+		{
+			"id": "Mozilla.Thunderbird.ja",
+			"source": "winget",
+			"description": "MS Store版はプロファイルフォルダが%APPDAT%内に無いので避ける",
+			"pin": true,
+			"device": [
+				"Desktop"
+			]
+		},
+		{
+			"id": "MPC-BE.MPC-BE",
+			"source": "winget"
+		},
+		{
+			"id": "muesli.duf",
+			"source": "winget"
+		},
+		{
+			"id": "namazso.OpenHashTab",
+			"source": "winget"
+		},
+		{
+			"id": "namazso.PawnIO",
+			"source": "winget",
+			"description": "Fan Controlの依存",
+			"pin": true,
+			"skip_install": true
+		},
+		{
+			"id": "NexusMods.Vortex",
+			"source": "winget",
+			"pin": true,
+			"device": [
+				"Desktop"
+			]
+		},
+		{
+			"id": "Notepad++.Notepad++",
+			"source": "winget"
+		},
+		{
+			"id": "ogham.dog",
+			"source": "winget"
+		},
+		{
+			"id": "OlegDanilov.RapidEnvironmentEditor",
+			"source": "winget"
+		},
+		{
+			"id": "OO-Software.ShutUp10",
+			"source": "winget",
+			"disabled": true
+		},
+		{
+			"id": "Ookla.Speedtest.CLI",
+			"source": "winget"
+		},
+		{
+			"id": "OpenAI.Codex",
+			"source": "winget",
+			"description": "Codex CLI",
+			"pin": true
+		},
+		{
+			"id": "Piriform.Speccy",
+			"source": "winget",
+			"disabled": true
+		},
+		{
+			"id": "Playnite.Playnite",
+			"source": "winget",
+			"pin": true,
+			"device": [
+				"Desktop"
+			]
+		},
+		{
+			"id": "Proton.ProtonPass",
+			"source": "winget",
+			"pin": true
+		},
+		{
+			"id": "Proton.ProtonPass.CLI",
+			"source": "winget",
+			"pin": true
+		},
+		{
+			"id": "Proton.ProtonVPN",
+			"source": "winget",
+			"pin": true
+		},
+		{
+			"id": "QNAP.QfinderPro",
+			"source": "winget",
+			"pin": true
+		},
+		{
+			"id": "Rainmeter.Rainmeter",
+			"source": "winget",
+			"disabled": true
+		},
+		{
+			"id": "Rem0o.FanControl",
+			"source": "winget",
+			"pin": true,
+			"device": [
+				"Desktop"
+			]
+		},
+		{
+			"id": "Rustlang.Rustup",
+			"source": "winget",
+			"pin": true
+		},
+		{
+			"id": "SanDisk.Dashboard",
+			"source": "winget",
+			"pin": true,
+			"device": [
+				"Desktop"
+			]
+		},
+		{
+			"id": "SDAssociation.SDMemoryCardFormatter",
+			"source": "winget",
+			"device": [
+				"Desktop"
+			]
+		},
+		{
+			"id": "sharkdp.bat",
+			"source": "winget"
+		},
+		{
+			"id": "sharkdp.fd",
+			"source": "winget"
+		},
+		{
+			"id": "Spicetify.Spicetify",
+			"source": "winget",
+			"disabled": true,
+			"pin": true
+		},
+		{
+			"id": "Syncthing.Syncthing",
+			"source": "winget",
+			"pin": true
+		},
+		{
+			"id": "Tailscale.Tailscale",
+			"source": "winget"
+		},
+		{
+			"id": "TechPowerUp.GPU-Z",
+			"source": "winget",
+			"pin": true,
+			"device": [
+				"Desktop"
+			]
+		},
+		{
+			"id": "TorProject.TorBrowser",
+			"source": "winget",
+			"pin": true
+		},
+		{
+			"id": "UderzoSoftware.SpaceSniffer",
+			"source": "winget"
+		},
+		{
+			"id": "Unity.UnityHub",
+			"source": "winget",
+			"disabled": true,
+			"pin": true,
+			"device": [
+				"Desktop"
+			]
+		},
+		{
+			"id": "uutils.coreutils",
+			"source": "winget",
+			"description": "Microsoft.coreutils に切り替え",
+			"disabled": true
+		},
+		{
+			"id": "Valve.Steam",
+			"source": "winget",
+			"pin": true
+		},
+		{
+			"id": "VideoLAN.x264",
+			"source": "winget"
+		},
+		{
+			"id": "voidtools.Everything.Alpha",
+			"source": "winget"
+		},
+		{
+			"id": "voidtools.Everything.Beta",
+			"source": "winget"
+		},
+		{
+			"id": "Wagnardsoft.DisplayDriverUninstaller",
+			"source": "winget"
+		},
+		{
+			"id": "WinMerge.WinMerge",
+			"source": "winget"
+		},
+		{
+			"id": "WinSCP.WinSCP",
+			"source": "winget",
+			"description": "Store版は有料"
+		},
+		{
+			"id": "Xiph.FLAC",
+			"source": "winget"
+		},
+		{
+			"id": "XP89DCGQ3K6VLD",
+			"source": "msstore",
+			"description": "PowerToys",
+			"pin": true
+		},
+		{
+			"id": "XP8BSBGQW2DKS0",
+			"source": "msstore",
+			"description": "Daum.PotPlayer",
+			"pin": true,
+			"device": [
+				"Desktop"
+			]
+		},
+		{
+			"id": "XP8CBJ40XLBWKX",
+			"source": "msstore",
+			"description": "Docker.DockerDesktop",
+			"disabled": true,
+			"pin": true,
+			"device": [
+				"Desktop"
+			]
+		},
+		{
+			"id": "XP8K0J757HHRDW",
+			"source": "msstore",
+			"description": "Audacity",
+			"pin": true
+		},
+		{
+			"id": "XP8K4RGX25G3GM",
+			"source": "msstore",
+			"description": "CrystalDewWorld.CrystalDiskInfo"
+		},
+		{
+			"id": "XP99J3KP4XZ4VV",
+			"source": "msstore",
+			"description": "Zoom.Zoom",
+			"disabled": true,
+			"pin": true
+		},
+		{
+			"id": "XPDBVSS44R0L9H",
+			"source": "msstore",
+			"description": "Notion.Notion",
+			"pin": true
+		},
+		{
+			"id": "XPDBZPZ0LJ8RT3",
+			"source": "msstore",
+			"description": "SpecialK.SpecialK",
+			"pin": true,
+			"device": [
+				"Desktop"
+			]
+		},
+		{
+			"id": "9MZPRTH5C0TB",
+			"pin": true,
+			"source": "msstore",
+			"description": "JPEG XL Image Extension"
+		},
+		{
+			"id": "XPDC2RH70K22MN",
+			"source": "msstore",
+			"description": "Discord.Discord",
+			"pin": true
+		},
+		{
+			"id": "XPDNLRSZS027N2",
+			"source": "msstore",
+			"description": "Dell Display and Peripheral Manager",
+			"pin": true,
+			"device": [
+				"Desktop"
+			]
+		},
+		{
+			"id": "XPDP2QW12DFSFK",
+			"source": "msstore",
+			"description": "Ubisoft.Connect",
+			"pin": true
+		},
+		{
+			"id": "XPFCC4CD725961",
+			"source": "msstore",
+			"description": "LINE.LINE",
 			"pin": true,
 			"option": [
 				"--ignore-security-hash"
@@ -432,510 +1163,34 @@
 			]
 		},
 		{
-			"id": "LLVM.LLVM",
-			"disabled": true
-		},
-		{
-			"id": "Logitech.GHUB",
-			"pin": true,
-			"device": [
-				"Desktop"
-			]
-		},
-		{
-			"id": "mbuilov.sed",
-			"description": "coreutilsにありそう",
-			"disabled": true
-		},
-		{
-			"id": "MediaArea.MediaInfo"
-		},
-		{
-			"id": "MediaArea.MediaInfo.GUI"
-		},
-		{
-			"id": "Meta.Zstandard"
-		},
-		{
-			"id": "MHNexus.HxD"
-		},
-		{
-			"id": "Microsoft.AppInstaller",
-			"description": "winget cli",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.Coreutils"
-		},
-		{
-			"id": "Microsoft.DevHome",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.DirectX",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.DotNet.DesktopRuntime.10",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.DotNet.DesktopRuntime.5",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.DotNet.DesktopRuntime.6",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.DotNet.DesktopRuntime.7",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.DotNet.DesktopRuntime.8",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.DotNet.DesktopRuntime.9",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.DotNet.Native.Runtime",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.DotNet.Runtime.9",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.DotNet.SDK.10",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.DotNet.SDK.3_1",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.DotNet.SDK.6",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.DotNet.SDK.8",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.Edge",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.EdgeWebView2Runtime",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.GameInput",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.Office",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.OneDrive",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.Teams",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.Teams.Classic",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.Teams.Free",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.UI.Xaml.2.7",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.UI.Xaml.2.8",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.VCLibs.14",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.VCLibs.Desktop.14",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.VCRedist.2008.x64",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.VCRedist.2008.x86",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.VCRedist.2010.x64",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.VCRedist.2010.x86",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.VCRedist.2012.x64",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.VCRedist.2012.x86",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.VCRedist.2013.x64",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.VCRedist.2013.x86",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.VCRedist.2015+.x64",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.VCRedist.2015+.x86",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.VisualStudio.Community",
+			"id": "XPFCG5NRKXQPKT",
+			"source": "msstore",
+			"description": "Foxit.FoxitReader",
 			"pin": true
 		},
 		{
-			"id": "Microsoft.VisualStudioCode",
-			"pin": true,
-			"option": [
-				"--override",
-				"/silent /mergetasks=\"\"!desktopicon,addcontextmenufiles,addcontextmenufolders,associatewithfiles\"\""
-			]
-		},
-		{
-			"id": "Microsoft.WindowsAppRuntime.1.5",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.WindowsAppRuntime.1.6",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.WindowsAppRuntime.1.7",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.WindowsAppRuntime.1.8",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "Microsoft.WindowsTerminal.Preview",
+			"id": "XPFFH613W8V6LV",
+			"source": "msstore",
+			"description": "OBSProject.OBSStudio",
 			"pin": true
-		},
-		{
-			"id": "Microsoft.WSL",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "MikeFarah.yq"
-		},
-		{
-			"id": "MoritzBunkus.MKVToolNix"
-		},
-		{
-			"id": "Mozilla.Firefox",
-			"pin": true
-		},
-		{
-			"id": "Mozilla.opus-tools"
-		},
-		{
-			"id": "Mozilla.Thunderbird.ja",
-			"pin": true,
-			"device": [
-				"Desktop"
-			]
-		},
-		{
-			"id": "MPC-BE.MPC-BE"
-		},
-		{
-			"id": "muesli.duf"
-		},
-		{
-			"id": "MusicBee.MusicBee",
-			"description": "ベータ版が降ってこないので入れない",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "namazso.OpenHashTab"
-		},
-		{
-			"id": "namazso.PawnIO",
-			"description": "Fan Controlの依存",
-			"pin": true,
-			"skip_install": true
-		},
-		{
-			"id": "NexusMods.Vortex",
-			"pin": true,
-			"device": [
-				"Desktop"
-			]
-		},
-		{
-			"id": "Notepad++.Notepad++"
-		},
-		{
-			"id": "Notion.Notion",
-			"pin": true
-		},
-		{
-			"id": "OBSProject.OBSStudio",
-			"disabled": true,
-			"pin": true
-		},
-		{
-			"id": "ogham.dog"
-		},
-		{
-			"id": "OlegDanilov.RapidEnvironmentEditor"
-		},
-		{
-			"id": "OO-Software.ShutUp10"
-		},
-		{
-			"id": "Ookla.Speedtest.CLI"
-		},
-		{
-			"id": "Ookla.Speedtest.Desktop",
-			"disabled": true
-		},
-		{
-			"id": "OpenAI.Codex",
-			"description": "Codex CLI",
-			"pin": true
-		},
-		{
-			"id": "Piriform.Speccy",
-			"disabled": true
-		},
-		{
-			"id": "Playnite.Playnite",
-			"pin": true,
-			"device": [
-				"Desktop"
-			]
-		},
-		{
-			"id": "Proton.ProtonPass",
-			"pin": true
-		},
-		{
-			"id": "Proton.ProtonVPN",
-			"pin": true
-		},
-		{
-			"id": "QNAP.QfinderPro",
-			"pin": true
-		},
-		{
-			"id": "Rainmeter.Rainmeter",
-			"disabled": true
-		},
-		{
-			"id": "Rem0o.FanControl",
-			"pin": true,
-			"device": [
-				"Desktop"
-			]
-		},
-		{
-			"id": "Rustlang.Rustup",
-			"pin": true
-		},
-		{
-			"id": "SanDisk.Dashboard",
-			"pin": true,
-			"device": [
-				"Desktop"
-			]
-		},
-		{
-			"id": "SDAssociation.SDMemoryCardFormatter",
-			"device": [
-				"Desktop"
-			]
-		},
-		{
-			"id": "sharkdp.bat"
-		},
-		{
-			"id": "sharkdp.fd"
-		},
-		{
-			"id": "SlackTechnologies.Slack",
-			"pin": true
-		},
-		{
-			"id": "SpecialK.SpecialK",
-			"pin": true,
-			"device": [
-				"Desktop"
-			]
-		},
-		{
-			"id": "Spicetify.Spicetify",
-			"disabled": true,
-			"pin": true
-		},
-		{
-			"id": "Spotify.Spotify",
-			"pin": true
-		},
-		{
-			"id": "Syncthing.Syncthing",
-			"pin": true
-		},
-		{
-			"id": "Tailscale.Tailscale"
-		},
-		{
-			"id": "TechPowerUp.GPU-Z",
-			"pin": true,
-			"device": [
-				"Desktop"
-			]
-		},
-		{
-			"id": "TorProject.TorBrowser",
-			"pin": true
-		},
-		{
-			"id": "Ubisoft.Connect",
-			"pin": true
-		},
-		{
-			"id": "UderzoSoftware.SpaceSniffer"
-		},
-		{
-			"id": "Unity.UnityHub",
-			"disabled": true,
-			"pin": true,
-			"device": [
-				"Desktop"
-			]
-		},
-		{
-			"id": "uutils.coreutils",
-			"description": "Microsoft.coreutils に切り替え",
-			"disabled": true
-		},
-		{
-			"id": "Valve.Steam",
-			"pin": true
-		},
-		{
-			"id": "VideoLAN.x264"
-		},
-		{
-			"id": "voidtools.Everything.Alpha"
-		},
-		{
-			"id": "voidtools.Everything.Beta"
-		},
-		{
-			"id": "Wagnardsoft.DisplayDriverUninstaller"
-		},
-		{
-			"id": "WinMerge.WinMerge"
-		},
-		{
-			"id": "WinSCP.WinSCP"
-		},
-		{
-			"id": "Xiph.FLAC"
-		},
-		{
-			"id": "XP89DCGQ3K6VLD",
-			"description": "PowerToys",
-			"pin": true
-		},
-		{
-			"id": "XP8K0J757HHRDW",
-			"description": "Audacity",
-			"pin": true
-		},
-		{
-			"id": "XPDNLRSZS027N2",
-			"description": "Dell Display and Peripheral Manager",
-			"pin": true,
-			"device": [
-				"Desktop"
-			]
 		},
 		{
 			"id": "XPFFTQ032PTPHF",
+			"source": "msstore",
 			"description": "UniGetUI (WingetUI)",
+			"disabled": true,
 			"pin": true
 		},
 		{
-			"id": "Zoom.Zoom",
-			"disabled": true,
+			"id": "XPFFX05VWCWTRT",
+			"source": "msstore",
+			"description": "EaseUS.PartitionMaster",
+			"disabled": true
+		},
+		{
+			"id": "XPFPPN5PLH3BFV",
+			"source": "msstore",
+			"description": "JetBrains.Toolbox",
 			"pin": true
 		}
 	]

@@ -1,3 +1,5 @@
+#Requires -Version 7.6
+
 Param (
     [string]$Manifest = "$PSScriptRoot/winget-packages.json"
 )
@@ -36,6 +38,8 @@ function Install-Package {
                 "--exact"
                 "--id"
                 $Package.id
+                "--source"
+                $Package.source
                 "--accept-package-agreements"
                 "--accept-source-agreements"
             )

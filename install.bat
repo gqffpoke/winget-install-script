@@ -1,4 +1,4 @@
 @echo off
 
-powershell %~dp0winget.ps1
+pwsh %~dp0install.ps1
 pause

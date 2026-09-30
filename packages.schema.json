@@ -11,7 +11,9 @@
 			"uniqueItems": true
 		}
 	},
-	"required": ["packages"],
+	"required": [
+		"packages"
+	],
 	"defs": {
 		"package": {
 			"type": "object",
@@ -47,9 +49,19 @@
 				},
 				"disabled": {
 					"type": "boolean"
+				},
+				"source": {
+					"type": "string",
+					"enum": [
+						"winget",
+						"msstore"
+					]
 				}
 			},
-			"required": ["id"],
+			"required": [
+				"id",
+				"source"
+			],
 			"additionalProperties": false
 		}
 	}
