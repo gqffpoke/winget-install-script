@@ -1,11 +1,17 @@
 #Requires -Version 7.6
 
-Param (
-    [string]$Manifest = "$PSScriptRoot/winget-packages.json"
-)
+$Manifest = "$PSScriptRoot/winget-packages.json"
+$UserManifest = "$PSScriptRoot/winget-packages.user.json"
 
 function Main {
     $packages = (Get-Content $Manifest -Raw -Encoding UTF8 | ConvertFrom-Json).packages
+
+    if (Test-Path $UserManifest) {
+        Write-Host "ユーザーマニフェストが見つかりました。ユーザーマニフェストのパッケージを追加します"
+        $userPackages = (Get-Content $UserManifest -Raw -Encoding UTF8 | ConvertFrom-Json).packages
+        $packages += $userPackages
+    }
+
     $packages | Foreach-Object { Install-Package $_ }
     Write-Host "winget install が終了しました"
 }
